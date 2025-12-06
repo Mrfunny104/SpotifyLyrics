@@ -1,0 +1,16 @@
+# Sensitive credentials
+@Resources/spotify_config.json
+
+# Runtime files
+@Resources/lyrics.txt
+@Resources/lyrics_cache.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

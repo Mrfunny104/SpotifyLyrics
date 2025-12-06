@@ -1,0 +1,1 @@
+{"song_info": "", "previous": "", "current": "Error: 'charmap' codec can't encode c", "next": ""}
