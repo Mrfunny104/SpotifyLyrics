@@ -28,8 +28,9 @@ py -m pip install --upgrade requests beautifulsoup4
 
 2) Create Spotify app & refresh token:
 - Create an app at <https://developer.spotify.com/dashboard>
-- Add redirect URI: `http://localhost:8888/callback`
-- Generate a refresh token (via your preferred helper script or tool)
+- Add redirect URI: `https://example.com/callback` (or `http://127.0.0.1:8888/callback` if using local server method)
+- Run `@Resources\get_token_simple.py` to generate refresh token (uses `https://example.com/callback`)
+- Alternatively, use `@Resources\get_spotify_token.py` if you prefer the `127.0.0.1:8888` method
 
 3) Create Genius token:
 - <https://genius.com/api-clients> → create client → copy access token
