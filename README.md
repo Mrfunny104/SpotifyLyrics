@@ -97,7 +97,7 @@ That version needs:
 - A Genius API access token
 - Spotify Premium, because the Web API playback endpoint requires it
 
-Setup notes for that edition are in [`Older API Version/README.md`](Older%20API%20Version/README.md). Keep `spotify_config.json` private.
+Setup notes for that edition are in [`Older API Version/README.md`](Older%20API%20Version/README.md).
 
 ## File layout
 
@@ -119,11 +119,3 @@ SpotifyLyrics/
       ├─ SpotifyLyrics.py          # Spotify Web API backend
       └─ spotify_config.example.json
 ```
-
-## Privacy
-
-Do not publish or commit `spotify_config.json`, lyric caches, or other runtime files. Credentials stay on your machine.
-
-## Licence
-
-Personal use. Credentials remain yours. Do not distribute them.
