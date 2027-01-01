@@ -1,9 +1,15 @@
 # Sensitive credentials
 @Resources/spotify_config.json
+Older API Version/@Resources/spotify_config.json
 
 # Runtime files
 @Resources/lyrics.txt
 @Resources/lyrics_cache.json
+@Resources/playback_state.json
+@Resources/output.txt
+Older API Version/@Resources/lyrics.txt
+Older API Version/@Resources/lyrics_cache.json
+Older API Version/@Resources/output.txt
 
 # Python cache
 __pycache__/
